@@ -879,7 +879,7 @@ If you use this work in your research, please cite:
 
 The authors acknowledge comprehensive utilisation of:
 - **Xilinx Vivado Design Suite 2024.1** for design implementation and analysis
-- **SiliconMind AI-Driven FPGA Optimization Platform** for health scoring and strategic optimization guidance ([github.com/saiprasad367/SILICON_MIND](https://github.com/saiprasad367/SILICON_MIND))
+- **SiliconMind AI-Driven FPGA Optimization Platform** for health scoring and strategic optimization guidance .
 - **CMR College of Engineering & Technology, Hyderabad** for providing computational infrastructure, FPGA development resources, and dedicated research environment support
 
 ---
@@ -897,7 +897,7 @@ The authors acknowledge comprehensive utilisation of:
 9. S. Balasubramani et al., "Approximate computing for deep learning inference," *IEEE Trans. Emerg. Top. Comput.*, vol. 11, no. 2, pp. 301–315, Apr. 2023.
 10. Y. Wu, Y. He, and W. Zhang, "LUT-based approximate multipliers for FPGA inference accelerators," *Proc. IEEE FPT*, pp. 1–9, Dec. 2023.
 11. T. Chen and C. Guestrin, "XGBoost: A scalable tree boosting system," *Proc. KDD*, pp. 785–794, Aug. 2016.
-12. Saiprasad, "SiliconMind: FPGA AI Pilot," *CMR College Tech. Report*, Apr. 2026. [Online]: [github.com/saiprasad367/SILICON_MIND](https://github.com/saiprasad367/SILICON_MIND)
+
 
 ---
 
