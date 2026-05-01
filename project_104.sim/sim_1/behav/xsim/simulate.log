@@ -1,0 +1,13 @@
+Time resolution is 1 ps
+
+===== AI HYBRID MULTIPLIER TEST =====
+
+[PASS] 1: Force Exact | 63 x 63 = 3969 (Mode=0)
+[PASS] 2: Force Ultra Approx | 1 x 0 = 0 (Mode=1)
+[PASS] 3: Force Ultra Approx | 2 x 0 = 0 (Mode=1)
+[PASS] 4: Force Approx | 3 x 5 = 15 (Mode=10)
+[PASS] 5: Force Hybrid | 200 x 180 = 36000 (Mode=10)
+[PASS] 6: Force Hybrid Var | 255 x 200 = 51000 (Mode=100)
+[PASS] 7: Zero x Zero | 0 x 0 = 0 (Mode=1)
+[PASS] 8: One x One | 1 x 1 = 1 (Mode=10)
+[PASS] 9: Small | 2 x 3 = 6 (Mode=10)

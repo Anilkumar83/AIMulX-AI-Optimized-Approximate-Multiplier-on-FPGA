@@ -1,0 +1,40 @@
+Vivado Simulator v2024.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L uvm -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_ai_hybrid_multiplier_top_behav xil_defaultlib.tb_ai_hybrid_multiplier_top xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.input_interface
+Compiling module xil_defaultlib.magnitude_detector
+Compiling module xil_defaultlib.bit_density_calculator
+Compiling module xil_defaultlib.msb_analyzer
+Compiling module xil_defaultlib.range_detector
+Compiling module xil_defaultlib.feature_extractor
+Compiling module xil_defaultlib.threshold_comparator_default
+Compiling module xil_defaultlib.decision_tree_logic
+Compiling module xil_defaultlib.mode_encoder
+Compiling module xil_defaultlib.ai_decision_engine
+Compiling module xil_defaultlib.mode_decoder
+Compiling module xil_defaultlib.control_signal_generator
+Compiling module xil_defaultlib.pipeline_controller
+Compiling module xil_defaultlib.control_unit
+Compiling module xil_defaultlib.msb_selector_default
+Compiling module xil_defaultlib.lsb_selector
+Compiling module xil_defaultlib.hybrid_partition_unit_default
+Compiling module xil_defaultlib.exact_multiplier_block
+Compiling module xil_defaultlib.approx_multiplier_block
+Compiling module xil_defaultlib.partial_product_generator_defaul...
+Compiling module xil_defaultlib.reduction_tree
+Compiling module xil_defaultlib.hybrid_multiplier_core
+Compiling module xil_defaultlib.final_adder_default
+Compiling module xil_defaultlib.mux_3x1
+Compiling module xil_defaultlib.output_selector
+Compiling module xil_defaultlib.ai_hybrid_multiplier_top_default
+Compiling module xil_defaultlib.tb_ai_hybrid_multiplier_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_ai_hybrid_multiplier_top_behav

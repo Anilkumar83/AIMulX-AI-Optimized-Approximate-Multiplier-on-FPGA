@@ -1,0 +1,367 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Apr 29 01:53:06 2026
+| Host         : LAPTOP-89M740QD running 64-bit major release  (build 9200)
+| Command      : report_methodology -file ai_hybrid_multiplier_top_methodology_drc_routed.rpt -pb ai_hybrid_multiplier_top_methodology_drc_routed.pb -rpx ai_hybrid_multiplier_top_methodology_drc_routed.rpx
+| Design       : ai_hybrid_multiplier_top
+| Device       : xc7k70tfbv676-1
+| Speed File   : -1
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max violations: <unlimited>
+             Violations found: 58
++-----------+----------+------------------------------------------+------------+
+| Rule      | Severity | Description                              | Violations |
++-----------+----------+------------------------------------------+------------+
+| TIMING-16 | Warning  | Large setup violation                    | 20         |
+| TIMING-18 | Warning  | Missing input or output delay            | 18         |
+| XDCH-2    | Warning  | Same min and max delay values on IO port | 20         |
++-----------+----------+------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-16#1 Warning
+Large setup violation  
+There is a large setup violation of -1.507 ns between u_out/final_result_reg[4]/C (clocked by clk) and output_result[4] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#2 Warning
+Large setup violation  
+There is a large setup violation of -1.522 ns between u_ai/mult_mode_reg[0]_lopt_replica/C (clocked by clk) and mult_mode[0] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#3 Warning
+Large setup violation  
+There is a large setup violation of -1.522 ns between u_out/final_result_reg[2]/C (clocked by clk) and output_result[2] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#4 Warning
+Large setup violation  
+There is a large setup violation of -1.524 ns between u_out/final_result_reg[3]/C (clocked by clk) and output_result[3] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#5 Warning
+Large setup violation  
+There is a large setup violation of -1.526 ns between u_out/final_result_reg[15]/C (clocked by clk) and output_result[15] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#6 Warning
+Large setup violation  
+There is a large setup violation of -1.527 ns between u_out/final_result_reg[0]/C (clocked by clk) and output_result[0] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#7 Warning
+Large setup violation  
+There is a large setup violation of -1.528 ns between u_out/final_result_reg[8]/C (clocked by clk) and output_result[8] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#8 Warning
+Large setup violation  
+There is a large setup violation of -1.531 ns between u_out/final_result_reg[6]/C (clocked by clk) and output_result[6] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#9 Warning
+Large setup violation  
+There is a large setup violation of -1.535 ns between u_out/final_result_reg[7]/C (clocked by clk) and output_result[7] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#10 Warning
+Large setup violation  
+There is a large setup violation of -1.537 ns between u_out/final_result_reg[9]/C (clocked by clk) and output_result[9] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#11 Warning
+Large setup violation  
+There is a large setup violation of -1.538 ns between u_ai/mult_mode_reg[2]_lopt_replica/C (clocked by clk) and mult_mode[2] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#12 Warning
+Large setup violation  
+There is a large setup violation of -1.539 ns between u_out/final_result_reg[11]/C (clocked by clk) and output_result[11] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#13 Warning
+Large setup violation  
+There is a large setup violation of -1.540 ns between u_ai/mult_mode_reg[1]_lopt_replica/C (clocked by clk) and mult_mode[1] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#14 Warning
+Large setup violation  
+There is a large setup violation of -1.541 ns between u_out/final_result_reg[12]/C (clocked by clk) and output_result[12] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#15 Warning
+Large setup violation  
+There is a large setup violation of -1.551 ns between u_out/final_result_reg[14]/C (clocked by clk) and output_result[14] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#16 Warning
+Large setup violation  
+There is a large setup violation of -1.559 ns between u_out/final_result_reg[13]/C (clocked by clk) and output_result[13] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#17 Warning
+Large setup violation  
+There is a large setup violation of -1.561 ns between u_out/valid_out_reg/C (clocked by clk) and output_valid (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#18 Warning
+Large setup violation  
+There is a large setup violation of -1.598 ns between u_out/final_result_reg[5]/C (clocked by clk) and output_result[5] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#19 Warning
+Large setup violation  
+There is a large setup violation of -1.625 ns between u_out/final_result_reg[1]/C (clocked by clk) and output_result[1] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#20 Warning
+Large setup violation  
+There is a large setup violation of -1.631 ns between u_out/final_result_reg[10]/C (clocked by clk) and output_result[10] (clocked by clk). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-18#1 Warning
+Missing input or output delay  
+An input delay is missing on enable relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An input delay is missing on input_a_ext[0] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#3 Warning
+Missing input or output delay  
+An input delay is missing on input_a_ext[1] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#4 Warning
+Missing input or output delay  
+An input delay is missing on input_a_ext[2] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#5 Warning
+Missing input or output delay  
+An input delay is missing on input_a_ext[3] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#6 Warning
+Missing input or output delay  
+An input delay is missing on input_a_ext[4] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#7 Warning
+Missing input or output delay  
+An input delay is missing on input_a_ext[5] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#8 Warning
+Missing input or output delay  
+An input delay is missing on input_a_ext[6] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#9 Warning
+Missing input or output delay  
+An input delay is missing on input_a_ext[7] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#10 Warning
+Missing input or output delay  
+An input delay is missing on input_b_ext[0] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#11 Warning
+Missing input or output delay  
+An input delay is missing on input_b_ext[1] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#12 Warning
+Missing input or output delay  
+An input delay is missing on input_b_ext[2] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#13 Warning
+Missing input or output delay  
+An input delay is missing on input_b_ext[3] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#14 Warning
+Missing input or output delay  
+An input delay is missing on input_b_ext[4] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#15 Warning
+Missing input or output delay  
+An input delay is missing on input_b_ext[5] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#16 Warning
+Missing input or output delay  
+An input delay is missing on input_b_ext[6] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#17 Warning
+Missing input or output delay  
+An input delay is missing on input_b_ext[7] relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+TIMING-18#18 Warning
+Missing input or output delay  
+An input delay is missing on input_valid relative to the rising and/or falling clock edge(s) of clk.
+Related violations: <none>
+
+XDCH-2#1 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'mult_mode[0]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#2 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'mult_mode[1]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#3 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'mult_mode[2]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#4 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[0]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#5 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[10]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#6 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[11]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#7 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[12]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#8 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[13]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#9 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[14]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#10 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[15]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#11 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[1]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#12 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[2]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#13 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[3]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#14 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[4]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#15 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[5]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#16 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[6]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#17 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[7]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#18 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[8]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#19 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_result[9]' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+XDCH-2#20 Warning
+Same min and max delay values on IO port  
+The same output delay of 1.000 ns has been defined on port 'output_valid' relative to clock clk for both max and min. Make sure this reflects the design intent.
+set_output_delay -clock clk 1.000 [all_outputs]
+C:/Users/ANIL KUMAR/project_104/project_104.srcs/constrs_1/new/constraints.xdc (Line: 18)
+Related violations: <none>
+
+

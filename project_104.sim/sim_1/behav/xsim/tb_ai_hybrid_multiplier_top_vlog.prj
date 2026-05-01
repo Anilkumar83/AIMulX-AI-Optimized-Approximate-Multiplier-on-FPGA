@@ -1,0 +1,18 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/ai_decision_engine.sv" \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/ai_hybrid_multiplier_top.sv" \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/control_unit.sv" \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/feature_extractor.sv" \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/final_adder.sv" \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/hybrid_multiplier_core.sv" \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/hybrid_partition_unit.sv" \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/input_interface.sv" \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/output_selector.sv" \
+"../../../../../../../IEEE_AI_Hybrid_Multiplier/tb_ai_hybrid_multiplier_top.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

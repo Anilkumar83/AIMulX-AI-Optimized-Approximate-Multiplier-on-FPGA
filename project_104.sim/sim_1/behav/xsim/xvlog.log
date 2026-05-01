@@ -1,0 +1,38 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/ai_decision_engine.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decision_tree_logic
+INFO: [VRFC 10-311] analyzing module threshold_comparator
+INFO: [VRFC 10-311] analyzing module mode_encoder
+INFO: [VRFC 10-311] analyzing module ai_decision_engine
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/ai_hybrid_multiplier_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ai_hybrid_multiplier_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/control_unit.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mode_decoder
+INFO: [VRFC 10-311] analyzing module control_signal_generator
+INFO: [VRFC 10-311] analyzing module pipeline_controller
+INFO: [VRFC 10-311] analyzing module control_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/feature_extractor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module magnitude_detector
+INFO: [VRFC 10-311] analyzing module bit_density_calculator
+INFO: [VRFC 10-311] analyzing module msb_analyzer
+INFO: [VRFC 10-311] analyzing module range_detector
+INFO: [VRFC 10-311] analyzing module feature_extractor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/final_adder.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module carry_lookahead_block
+INFO: [VRFC 10-311] analyzing module final_adder
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/hybrid_multiplier_core.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module exact_multiplier_block
+INFO: [VRFC 10-311] analyzing module approx_multiplier_block
+INFO: [VRFC 10-311] analyzing module partial_product_generator
+INFO: [VRFC 10-311] analyzing module reduction_tree
+INFO: [VRFC 10-311] analyzing module hybrid_multiplier_core
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/hybrid_partition_unit.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module msb_selector
+INFO: [VRFC 10-311] analyzing module lsb_selector
+INFO: [VRFC 10-311] analyzing module hybrid_partition_unit
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/input_interface.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module input_interface
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/output_selector.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module output_selector
+INFO: [VRFC 10-311] analyzing module mux_3x1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/IEEE_AI_Hybrid_Multiplier/tb_ai_hybrid_multiplier_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_ai_hybrid_multiplier_top

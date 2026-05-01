@@ -1,0 +1,15 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/IEEE_AI_Hybrid_Multiplier/ai_decision_engine.sv,1777369632,systemVerilog,,C:/IEEE_AI_Hybrid_Multiplier/ai_hybrid_multiplier_top.sv,,ai_decision_engine;decision_tree_logic;mode_encoder;threshold_comparator,,uvm,,,,,,
+C:/IEEE_AI_Hybrid_Multiplier/ai_hybrid_multiplier_top.sv,1777371429,systemVerilog,,C:/IEEE_AI_Hybrid_Multiplier/control_unit.sv,,ai_hybrid_multiplier_top,,uvm,,,,,,
+C:/IEEE_AI_Hybrid_Multiplier/control_unit.sv,1777369618,systemVerilog,,C:/IEEE_AI_Hybrid_Multiplier/feature_extractor.sv,,control_signal_generator;control_unit;mode_decoder;pipeline_controller,,uvm,,,,,,
+C:/IEEE_AI_Hybrid_Multiplier/feature_extractor.sv,1777369672,systemVerilog,,C:/IEEE_AI_Hybrid_Multiplier/final_adder.sv,,bit_density_calculator;feature_extractor;magnitude_detector;msb_analyzer;range_detector,,uvm,,,,,,
+C:/IEEE_AI_Hybrid_Multiplier/final_adder.sv,1777365464,systemVerilog,,C:/IEEE_AI_Hybrid_Multiplier/hybrid_multiplier_core.sv,,carry_lookahead_block;final_adder,,uvm,,,,,,
+C:/IEEE_AI_Hybrid_Multiplier/hybrid_multiplier_core.sv,1777365464,systemVerilog,,C:/IEEE_AI_Hybrid_Multiplier/hybrid_partition_unit.sv,,approx_multiplier_block;exact_multiplier_block;hybrid_multiplier_core;partial_product_generator;reduction_tree,,uvm,,,,,,
+C:/IEEE_AI_Hybrid_Multiplier/hybrid_partition_unit.sv,1777369602,systemVerilog,,C:/IEEE_AI_Hybrid_Multiplier/input_interface.sv,,hybrid_partition_unit;lsb_selector;msb_selector,,uvm,,,,,,
+C:/IEEE_AI_Hybrid_Multiplier/input_interface.sv,1777369770,systemVerilog,,C:/IEEE_AI_Hybrid_Multiplier/output_selector.sv,,input_interface,,uvm,,,,,,
+C:/IEEE_AI_Hybrid_Multiplier/output_selector.sv,1777371835,systemVerilog,,C:/IEEE_AI_Hybrid_Multiplier/tb_ai_hybrid_multiplier_top.sv,,mux_3x1;output_selector,,uvm,,,,,,
+C:/IEEE_AI_Hybrid_Multiplier/tb_ai_hybrid_multiplier_top.sv,1777365464,systemVerilog,,,,tb_ai_hybrid_multiplier_top,,uvm,,,,,,
+C:/Users/ANIL KUMAR/project_104/project_104.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,uvm,,,,,,

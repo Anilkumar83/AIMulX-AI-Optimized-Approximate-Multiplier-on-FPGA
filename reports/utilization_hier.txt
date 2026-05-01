@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Wed Apr 29 01:53:24 2026
+| Host         : LAPTOP-89M740QD running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file {C:/Users/ANIL KUMAR/project_104/reports/utilization_hier.txt}
+| Design       : ai_hybrid_multiplier_top
+| Device       : xc7k70tfbv676-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------------+-------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+|           Instance           |          Module         | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++------------------------------+-------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+| ai_hybrid_multiplier_top     |                   (top) |        168 |        168 |       0 |    0 |  44 |      0 |      0 |          0 |
+|   (ai_hybrid_multiplier_top) |                   (top) |          0 |          0 |       0 |    0 |   4 |      0 |      0 |          0 |
+|   u_add                      |             final_adder |          0 |          0 |       0 |    0 |   1 |      0 |      0 |          0 |
+|   u_ai                       |      ai_decision_engine |         22 |         22 |       0 |    0 |   6 |      0 |      0 |          0 |
+|   u_input                    |         input_interface |        134 |        134 |       0 |    0 |  16 |      0 |      0 |          0 |
+|   u_mul                      |  hybrid_multiplier_core |         12 |         12 |       0 |    0 |   0 |      0 |      0 |          0 |
+|     approx_mult              | approx_multiplier_block |          6 |          6 |       0 |    0 |   0 |      0 |      0 |          0 |
+|     exact_mult               |  exact_multiplier_block |          6 |          6 |       0 |    0 |   0 |      0 |      0 |          0 |
+|   u_out                      |         output_selector |          1 |          1 |       0 |    0 |  17 |      0 |      0 |          0 |
++------------------------------+-------------------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
